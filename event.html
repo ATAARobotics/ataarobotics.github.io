@@ -68,24 +68,26 @@ title: Event Countdown
   }
 </style>
 
-  <div class="countdown-section">
-    <h2>2026 Canadian Pacific Regional (CANPAC)</h2>
-    <div id="canpac-timer" class="timer"></div>
-    <p><a href="https://www.thebluealliance.com/event/2026bcvi" target="_blank" rel="noopener noreferrer"
-        style="color:#ff4a4a; text-decoration:none;">View on The Blue Alliance</a></p>
-  </div>
+<div class="countdown-section">
+  <h2>FIRST Robotics Kickoff 2027</h2>
+  <div id="kickoff-timer" class="timer"></div>
+  <p><a href="https://www.firstinspires.org/" target="_blank" rel="noopener noreferrer"
+      style="color:#ff4a4a; text-decoration:none;">View on FIRST</a></p>
+</div>
 
-  <div class="countdown-section">
-    <h2>Las Vegas Regional</h2>
-    <div id="vegas-timer" class="timer"></div>
-    <p><a href="https://www.thebluealliance.com/event/2026nvlv" target="_blank" rel="noopener noreferrer"
-        style="color:#ff4a4a; text-decoration:none;">View on The Blue Alliance</a></p>
-  </div>
+<div class="countdown-section">
+  <h2>2027 Canadian Rockies Regional</h2>
+  <div id="canadian-timer" class="timer"></div>
+  <p><a href="https://frc-events.firstinspires.org/2027/ABCA" target="_blank" rel="noopener noreferrer"
+      style="color:#ff4a4a; text-decoration:none;">View on FIRST</a></p>
+</div>
 
-  <div class="countdown-section">
-    <h2>FIRST Championship 2026</h2>
-    <div id="first-timer" class="timer"></div>
-  </div>
+<div class="countdown-section">
+  <h2>FIRST Championship 2027</h2>
+  <div id="first-timer" class="timer"></div>
+  <p><a href="https://frc-events.firstinspires.org/2027/CMPTX" target="_blank" rel="noopener noreferrer"
+      style="color:#ff4a4a; text-decoration:none;">View on FIRST</a></p>
+</div>
 </main>
 
 <script>
@@ -99,7 +101,7 @@ title: Event Countdown
 
       if (diff <= 0) {
         clearInterval(interval);
-        timerEl.innerText = "🎉 It's time! 🎉";
+        timerEl.innerText = " It's time! ";
         return;
       }
 
@@ -112,8 +114,7 @@ title: Event Countdown
     }, 1000);
   }
 
-  
-  startCountdown("canpac-timer", "2026-03-04T09:00:00");
-  startCountdown("vegas-timer", "2026-04-08T09:00:00");
-  startCountdown("first-timer", "2026-04-29T09:00:00");
+  startCountdown("kickoff-timer", "2027-01-09T10:00:00-07:00");
+  startCountdown("canadian-timer", "2027-03-31T09:00:00-06:00");
+  startCountdown("first-timer", "2027-04-28T09:00:00-05:00");
 </script>
